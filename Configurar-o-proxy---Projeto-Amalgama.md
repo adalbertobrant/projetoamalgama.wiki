@@ -4,6 +4,8 @@ Welcome to the projetoamalgama wiki!
 
 git config --global http.proxy http://proxy.ufu.br:3128
 
+git config --global https.proxy https://proxy.ufu.br:3128
+
 git config --global sslVerify "false"
 
 2- Baixar o repositório usando o gitkraken
